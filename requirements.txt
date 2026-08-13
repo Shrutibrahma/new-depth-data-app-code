@@ -1,0 +1,43 @@
+# Depth-Detection Pipeline Requirements
+# ======================================
+
+# Core Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Image Processing
+opencv-python>=4.8.0
+Pillow>=9.0.0
+
+# Data Processing
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Visualization
+matplotlib>=3.7.0
+
+# Web Interface
+streamlit>=1.28.0
+pandas>=2.0.0
+
+# Environment configuration
+python-dotenv>=1.0.0
+
+# Progress Bars
+tqdm>=4.65.0
+
+# Hugging Face (for Depth-Anything model loading)
+huggingface-hub>=0.19.0
+safetensors>=0.4.0
+
+# Depth-Anything specific dependencies
+# (these are usually in the Depth-Anything repo)
+timm>=0.9.0
+
+# Optional: For faster image loading
+# pillow-simd>=9.0.0
+
+# Development/Testing (optional)
+# pytest>=7.0.0
+# black>=23.0.0
+# isort>=5.12.0

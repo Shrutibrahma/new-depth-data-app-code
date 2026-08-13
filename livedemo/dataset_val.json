@@ -1,0 +1,5644 @@
+[
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175436186917_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175436186917_depth.npy",
+    "annotations": [
+      {
+        "classname": "Handbag/Satchel",
+        "bbox": [
+          189,
+          266,
+          339,
+          372
+        ],
+        "confidence": 0.36988627910614014
+      },
+      {
+        "classname": "Truck",
+        "bbox": [
+          37,
+          0,
+          517,
+          340
+        ],
+        "confidence": 0.28210049867630005
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175034178846_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175034178846_depth.npy",
+    "annotations": [
+      {
+        "classname": "Traffic cone",
+        "bbox": [
+          260,
+          224,
+          365,
+          403
+        ],
+        "confidence": 0.9977906942367554
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_160628017195_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_160628017195_depth.npy",
+    "annotations": [
+      {
+        "classname": "Clock",
+        "bbox": [
+          12,
+          312,
+          122,
+          479
+        ],
+        "confidence": 0.25080424547195435
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_194937811583_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_194937811583_depth.npy",
+    "annotations": [
+      {
+        "classname": "Slippers",
+        "bbox": [
+          291,
+          103,
+          371,
+          200
+        ],
+        "confidence": 0.6846175789833069
+      },
+      {
+        "classname": "Skateboard",
+        "bbox": [
+          271,
+          103,
+          371,
+          423
+        ],
+        "confidence": 0.26654762029647827
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092712548734_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092712548734_depth.npy",
+    "annotations": [
+      {
+        "classname": "Vase",
+        "bbox": [
+          204,
+          21,
+          256,
+          46
+        ],
+        "confidence": 0.4208954870700836
+      },
+      {
+        "classname": "Trash bin Can",
+        "bbox": [
+          95,
+          27,
+          452,
+          439
+        ],
+        "confidence": 0.3299994170665741
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175927531320_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175927531320_depth.npy",
+    "annotations": [
+      {
+        "classname": "Truck",
+        "bbox": [
+          5,
+          82,
+          637,
+          311
+        ],
+        "confidence": 0.4852363169193268
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195724254957_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195724254957_depth.npy",
+    "annotations": [
+      {
+        "classname": "Boat",
+        "bbox": [
+          187,
+          176,
+          460,
+          258
+        ],
+        "confidence": 0.4310142397880554
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093624477626_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093624477626_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          94,
+          257,
+          560,
+          480
+        ],
+        "confidence": 0.44854745268821716
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_194945243914_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_194945243914_depth.npy",
+    "annotations": [
+      {
+        "classname": "Skateboard",
+        "bbox": [
+          328,
+          111,
+          423,
+          450
+        ],
+        "confidence": 0.6972413659095764
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175439473570_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175439473570_depth.npy",
+    "annotations": [
+      {
+        "classname": "Storage box",
+        "bbox": [
+          602,
+          243,
+          639,
+          294
+        ],
+        "confidence": 0.32119157910346985
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_180119702038_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_180119702038_depth.npy",
+    "annotations": [
+      {
+        "classname": "Truck",
+        "bbox": [
+          15,
+          68,
+          640,
+          320
+        ],
+        "confidence": 0.26191624999046326
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092649708992_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092649708992_depth.npy",
+    "annotations": [
+      {
+        "classname": "Barrel/bucket",
+        "bbox": [
+          0,
+          278,
+          62,
+          389
+        ],
+        "confidence": 0.7841759920120239
+      },
+      {
+        "classname": "Barrel/bucket",
+        "bbox": [
+          0,
+          193,
+          55,
+          271
+        ],
+        "confidence": 0.7476511001586914
+      },
+      {
+        "classname": "Barrel/bucket",
+        "bbox": [
+          149,
+          152,
+          494,
+          479
+        ],
+        "confidence": 0.5969861149787903
+      },
+      {
+        "classname": "Storage box",
+        "bbox": [
+          482,
+          323,
+          595,
+          375
+        ],
+        "confidence": 0.3048233985900879
+      },
+      {
+        "classname": "Barrel/bucket",
+        "bbox": [
+          482,
+          323,
+          595,
+          375
+        ],
+        "confidence": 0.28602296113967896
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085848912239_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085848912239_depth.npy",
+    "annotations": [
+      {
+        "classname": "Scissors",
+        "bbox": [
+          106,
+          14,
+          559,
+          274
+        ],
+        "confidence": 0.3217526972293854
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092920599862_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092920599862_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          445,
+          320,
+          458,
+          354
+        ],
+        "confidence": 0.6044314503669739
+      },
+      {
+        "classname": "Person",
+        "bbox": [
+          447,
+          312,
+          460,
+          354
+        ],
+        "confidence": 0.4266277849674225
+      },
+      {
+        "classname": "Traffic cone",
+        "bbox": [
+          35,
+          251,
+          50,
+          281
+        ],
+        "confidence": 0.2793506681919098
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175117977830_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175117977830_depth.npy",
+    "annotations": [
+      {
+        "classname": "Traffic cone",
+        "bbox": [
+          306,
+          116,
+          423,
+          304
+        ],
+        "confidence": 0.9972425699234009
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093329992653_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093329992653_depth.npy",
+    "annotations": [
+      {
+        "classname": "Cabinet/shelf",
+        "bbox": [
+          0,
+          97,
+          149,
+          391
+        ],
+        "confidence": 0.39522045850753784
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_174030067540_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_174030067540_depth.npy",
+    "annotations": [
+      {
+        "classname": "Car",
+        "bbox": [
+          0,
+          96,
+          640,
+          480
+        ],
+        "confidence": 0.5987411737442017
+      },
+      {
+        "classname": "Car",
+        "bbox": [
+          570,
+          109,
+          640,
+          163
+        ],
+        "confidence": 0.5141968131065369
+      },
+      {
+        "classname": "Person",
+        "bbox": [
+          137,
+          43,
+          147,
+          67
+        ],
+        "confidence": 0.44590359926223755
+      },
+      {
+        "classname": "Car",
+        "bbox": [
+          570,
+          108,
+          640,
+          136
+        ],
+        "confidence": 0.2517465353012085
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092628102635_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092628102635_depth.npy",
+    "annotations": [
+      {
+        "classname": "Laptop",
+        "bbox": [
+          0,
+          1,
+          639,
+          479
+        ],
+        "confidence": 0.44153428077697754
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_200408569376_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_200408569376_depth.npy",
+    "annotations": [
+      {
+        "classname": "Other Fish",
+        "bbox": [
+          4,
+          0,
+          640,
+          477
+        ],
+        "confidence": 0.4785815477371216
+      },
+      {
+        "classname": "Other Fish",
+        "bbox": [
+          76,
+          118,
+          395,
+          225
+        ],
+        "confidence": 0.37161633372306824
+      },
+      {
+        "classname": "Other Fish",
+        "bbox": [
+          18,
+          45,
+          395,
+          228
+        ],
+        "confidence": 0.34678831696510315
+      },
+      {
+        "classname": "Other Fish",
+        "bbox": [
+          80,
+          0,
+          391,
+          105
+        ],
+        "confidence": 0.2941925823688507
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_201823241656_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_201823241656_depth.npy",
+    "annotations": [
+      {
+        "classname": "Sneakers",
+        "bbox": [
+          114,
+          119,
+          326,
+          413
+        ],
+        "confidence": 0.42827776074409485
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_171002289779_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_171002289779_depth.npy",
+    "annotations": [
+      {
+        "classname": "Lantern",
+        "bbox": [
+          223,
+          326,
+          359,
+          466
+        ],
+        "confidence": 0.2676863372325897
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175123591677_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175123591677_depth.npy",
+    "annotations": [
+      {
+        "classname": "Traffic cone",
+        "bbox": [
+          383,
+          227,
+          545,
+          466
+        ],
+        "confidence": 0.9937912821769714
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_170955389763_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_170955389763_depth.npy",
+    "annotations": [
+      {
+        "classname": "Apple",
+        "bbox": [
+          330,
+          112,
+          459,
+          332
+        ],
+        "confidence": 0.512691855430603
+      },
+      {
+        "classname": "Person",
+        "bbox": [
+          1,
+          0,
+          640,
+          479
+        ],
+        "confidence": 0.46327123045921326
+      },
+      {
+        "classname": "Apple",
+        "bbox": [
+          70,
+          0,
+          193,
+          170
+        ],
+        "confidence": 0.323587030172348
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092658405838_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092658405838_depth.npy",
+    "annotations": [
+      {
+        "classname": "Barrel/bucket",
+        "bbox": [
+          0,
+          65,
+          43,
+          142
+        ],
+        "confidence": 0.7973191738128662
+      },
+      {
+        "classname": "Barrel/bucket",
+        "bbox": [
+          0,
+          152,
+          69,
+          262
+        ],
+        "confidence": 0.6614643931388855
+      },
+      {
+        "classname": "Barrel/bucket",
+        "bbox": [
+          162,
+          3,
+          543,
+          469
+        ],
+        "confidence": 0.6417552828788757
+      },
+      {
+        "classname": "Trash bin Can",
+        "bbox": [
+          161,
+          4,
+          549,
+          459
+        ],
+        "confidence": 0.6362529397010803
+      },
+      {
+        "classname": "Storage box",
+        "bbox": [
+          497,
+          198,
+          613,
+          250
+        ],
+        "confidence": 0.2775115966796875
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093617606126_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093617606126_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          36,
+          1,
+          356,
+          479
+        ],
+        "confidence": 0.8998469114303589
+      },
+      {
+        "classname": "Person",
+        "bbox": [
+          29,
+          1,
+          502,
+          476
+        ],
+        "confidence": 0.309957355260849
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_091233741825_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_091233741825_depth.npy",
+    "annotations": [
+      {
+        "classname": "Cup",
+        "bbox": [
+          516,
+          355,
+          583,
+          417
+        ],
+        "confidence": 0.29629772901535034
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195316426532_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195316426532_depth.npy",
+    "annotations": [
+      {
+        "classname": "Bench",
+        "bbox": [
+          311,
+          137,
+          432,
+          416
+        ],
+        "confidence": 0.2683731019496918
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175057185269_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175057185269_depth.npy",
+    "annotations": [
+      {
+        "classname": "Traffic cone",
+        "bbox": [
+          216,
+          195,
+          319,
+          359
+        ],
+        "confidence": 0.997913658618927
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092917238635_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092917238635_depth.npy",
+    "annotations": [
+      {
+        "classname": "Car",
+        "bbox": [
+          142,
+          168,
+          640,
+          480
+        ],
+        "confidence": 0.7305924296379089
+      },
+      {
+        "classname": "Person",
+        "bbox": [
+          29,
+          264,
+          44,
+          306
+        ],
+        "confidence": 0.6594875454902649
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092724767075_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092724767075_depth.npy",
+    "annotations": [
+      {
+        "classname": "Barrel/bucket",
+        "bbox": [
+          0,
+          252,
+          56,
+          363
+        ],
+        "confidence": 0.7886667251586914
+      },
+      {
+        "classname": "Trash bin Can",
+        "bbox": [
+          151,
+          102,
+          483,
+          479
+        ],
+        "confidence": 0.45654618740081787
+      },
+      {
+        "classname": "Barrel/bucket",
+        "bbox": [
+          151,
+          101,
+          483,
+          480
+        ],
+        "confidence": 0.44268327951431274
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_165442989948_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_165442989948_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          128,
+          163,
+          341,
+          480
+        ],
+        "confidence": 0.41452181339263916
+      },
+      {
+        "classname": "Glasses",
+        "bbox": [
+          248,
+          210,
+          288,
+          226
+        ],
+        "confidence": 0.2733210325241089
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195627863022_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195627863022_depth.npy",
+    "annotations": [
+      {
+        "classname": "Boat",
+        "bbox": [
+          292,
+          192,
+          487,
+          251
+        ],
+        "confidence": 0.281085729598999
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_161626761769_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_161626761769_depth.npy",
+    "annotations": [
+      {
+        "classname": "Bench",
+        "bbox": [
+          34,
+          11,
+          634,
+          479
+        ],
+        "confidence": 0.34862256050109863
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175627598568_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175627598568_depth.npy",
+    "annotations": [
+      {
+        "classname": "Handbag/Satchel",
+        "bbox": [
+          94,
+          355,
+          235,
+          454
+        ],
+        "confidence": 0.32207220792770386
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_161554843873_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_161554843873_depth.npy",
+    "annotations": [
+      {
+        "classname": "Bench",
+        "bbox": [
+          116,
+          134,
+          623,
+          479
+        ],
+        "confidence": 0.35411301255226135
+      },
+      {
+        "classname": "Bed",
+        "bbox": [
+          26,
+          113,
+          614,
+          478
+        ],
+        "confidence": 0.2696146070957184
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_185846270140_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_185846270140_depth.npy",
+    "annotations": [
+      {
+        "classname": "Dog",
+        "bbox": [
+          0,
+          0,
+          203,
+          435
+        ],
+        "confidence": 0.42174193263053894
+      },
+      {
+        "classname": "Desk",
+        "bbox": [
+          0,
+          158,
+          629,
+          480
+        ],
+        "confidence": 0.3237040638923645
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092835121590_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092835121590_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          13,
+          0,
+          640,
+          477
+        ],
+        "confidence": 0.4974597990512848
+      },
+      {
+        "classname": "Person",
+        "bbox": [
+          135,
+          178,
+          383,
+          469
+        ],
+        "confidence": 0.38041579723358154
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093620948688_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093620948688_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          51,
+          0,
+          345,
+          478
+        ],
+        "confidence": 0.9308663010597229
+      },
+      {
+        "classname": "Swing",
+        "bbox": [
+          299,
+          0,
+          441,
+          480
+        ],
+        "confidence": 0.3102877140045166
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_194910910341_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_194910910341_depth.npy",
+    "annotations": [
+      {
+        "classname": "Skateboard",
+        "bbox": [
+          172,
+          78,
+          299,
+          399
+        ],
+        "confidence": 0.5197201371192932
+      },
+      {
+        "classname": "Traffic Sign",
+        "bbox": [
+          216,
+          82,
+          301,
+          173
+        ],
+        "confidence": 0.25929856300354004
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195858934597_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195858934597_depth.npy",
+    "annotations": [
+      {
+        "classname": "Knife",
+        "bbox": [
+          208,
+          74,
+          463,
+          349
+        ],
+        "confidence": 0.41456788778305054
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175937497015_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175937497015_depth.npy",
+    "annotations": [
+      {
+        "classname": "Truck",
+        "bbox": [
+          38,
+          84,
+          639,
+          346
+        ],
+        "confidence": 0.4448763430118561
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085346479150_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085346479150_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          0,
+          0,
+          635,
+          479
+        ],
+        "confidence": 0.31238165497779846
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_091226371922_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_091226371922_depth.npy",
+    "annotations": [
+      {
+        "classname": "Cell Phone",
+        "bbox": [
+          160,
+          154,
+          375,
+          230
+        ],
+        "confidence": 0.29757675528526306
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175153285445_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175153285445_depth.npy",
+    "annotations": [
+      {
+        "classname": "Traffic cone",
+        "bbox": [
+          439,
+          136,
+          617,
+          399
+        ],
+        "confidence": 0.9917324781417847
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175654023904_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175654023904_depth.npy",
+    "annotations": [
+      {
+        "classname": "Handbag/Satchel",
+        "bbox": [
+          154,
+          341,
+          290,
+          426
+        ],
+        "confidence": 0.29474613070487976
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175135575944_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175135575944_depth.npy",
+    "annotations": [
+      {
+        "classname": "Traffic cone",
+        "bbox": [
+          108,
+          241,
+          275,
+          480
+        ],
+        "confidence": 0.8704735040664673
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092929941062_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092929941062_depth.npy",
+    "annotations": [
+      {
+        "classname": "Pickup Truck",
+        "bbox": [
+          192,
+          311,
+          523,
+          453
+        ],
+        "confidence": 0.837318480014801
+      },
+      {
+        "classname": "Traffic Light",
+        "bbox": [
+          590,
+          253,
+          608,
+          295
+        ],
+        "confidence": 0.25137487053871155
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_091537110027_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_091537110027_depth.npy",
+    "annotations": [
+      {
+        "classname": "Cup",
+        "bbox": [
+          534,
+          156,
+          640,
+          478
+        ],
+        "confidence": 0.419216126203537
+      },
+      {
+        "classname": "Bottle",
+        "bbox": [
+          535,
+          158,
+          640,
+          478
+        ],
+        "confidence": 0.38830992579460144
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092647256705_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092647256705_depth.npy",
+    "annotations": [
+      {
+        "classname": "Trash bin Can",
+        "bbox": [
+          0,
+          110,
+          337,
+          480
+        ],
+        "confidence": 0.6597208380699158
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085546528904_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085546528904_depth.npy",
+    "annotations": [
+      {
+        "classname": "Luggage",
+        "bbox": [
+          0,
+          14,
+          623,
+          478
+        ],
+        "confidence": 0.29521018266677856
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092708692780_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092708692780_depth.npy",
+    "annotations": [
+      {
+        "classname": "Trash bin Can",
+        "bbox": [
+          4,
+          0,
+          423,
+          473
+        ],
+        "confidence": 0.6636643409729004
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_165601337287_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_165601337287_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          0,
+          7,
+          640,
+          446
+        ],
+        "confidence": 0.36234867572784424
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175639170694_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175639170694_depth.npy",
+    "annotations": [
+      {
+        "classname": "Handbag/Satchel",
+        "bbox": [
+          185,
+          345,
+          328,
+          429
+        ],
+        "confidence": 0.28658217191696167
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_194907356711_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_194907356711_depth.npy",
+    "annotations": [
+      {
+        "classname": "Traffic Light",
+        "bbox": [
+          252,
+          63,
+          333,
+          159
+        ],
+        "confidence": 0.51678067445755
+      },
+      {
+        "classname": "Traffic Sign",
+        "bbox": [
+          253,
+          62,
+          333,
+          159
+        ],
+        "confidence": 0.4142492115497589
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_091249049470_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_091249049470_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          1,
+          1,
+          634,
+          480
+        ],
+        "confidence": 0.5726529955863953
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093625589989_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093625589989_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          477,
+          314,
+          639,
+          480
+        ],
+        "confidence": 0.5045046210289001
+      },
+      {
+        "classname": "Person",
+        "bbox": [
+          197,
+          410,
+          445,
+          480
+        ],
+        "confidence": 0.29537254571914673
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195739927018_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195739927018_depth.npy",
+    "annotations": [
+      {
+        "classname": "Boat",
+        "bbox": [
+          281,
+          177,
+          549,
+          252
+        ],
+        "confidence": 0.39669838547706604
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093213181890_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093213181890_depth.npy",
+    "annotations": [
+      {
+        "classname": "Ladder",
+        "bbox": [
+          168,
+          1,
+          381,
+          472
+        ],
+        "confidence": 0.25057077407836914
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_185817890869_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_185817890869_depth.npy",
+    "annotations": [
+      {
+        "classname": "Glasses",
+        "bbox": [
+          46,
+          115,
+          611,
+          282
+        ],
+        "confidence": 0.30388814210891724
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195022682085_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195022682085_depth.npy",
+    "annotations": [
+      {
+        "classname": "Cell Phone",
+        "bbox": [
+          297,
+          36,
+          401,
+          171
+        ],
+        "confidence": 0.4194488525390625
+      },
+      {
+        "classname": "Traffic Light",
+        "bbox": [
+          296,
+          36,
+          401,
+          171
+        ],
+        "confidence": 0.3672032654285431
+      },
+      {
+        "classname": "Skateboard",
+        "bbox": [
+          295,
+          38,
+          402,
+          441
+        ],
+        "confidence": 0.36287522315979004
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093332193891_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093332193891_depth.npy",
+    "annotations": [
+      {
+        "classname": "Faucet",
+        "bbox": [
+          232,
+          35,
+          303,
+          70
+        ],
+        "confidence": 0.26981502771377563
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_200444692946_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_200444692946_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          0,
+          0,
+          639,
+          477
+        ],
+        "confidence": 0.3565676808357239
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195718037399_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195718037399_depth.npy",
+    "annotations": [
+      {
+        "classname": "Boat",
+        "bbox": [
+          143,
+          128,
+          435,
+          234
+        ],
+        "confidence": 0.35344377160072327
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093701678289_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093701678289_depth.npy",
+    "annotations": [
+      {
+        "classname": "Traffic Light",
+        "bbox": [
+          442,
+          51,
+          512,
+          180
+        ],
+        "confidence": 0.7833555340766907
+      },
+      {
+        "classname": "Traffic cone",
+        "bbox": [
+          26,
+          287,
+          50,
+          337
+        ],
+        "confidence": 0.4102780520915985
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_201839242734_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_201839242734_depth.npy",
+    "annotations": [
+      {
+        "classname": "Bottle",
+        "bbox": [
+          235,
+          119,
+          413,
+          390
+        ],
+        "confidence": 0.4607011675834656
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175040003674_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175040003674_depth.npy",
+    "annotations": [
+      {
+        "classname": "Traffic cone",
+        "bbox": [
+          181,
+          302,
+          302,
+          480
+        ],
+        "confidence": 0.8357477784156799
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175209687610_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175209687610_depth.npy",
+    "annotations": [
+      {
+        "classname": "High Heels",
+        "bbox": [
+          125,
+          117,
+          299,
+          415
+        ],
+        "confidence": 0.5859553217887878
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195617178922_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195617178922_depth.npy",
+    "annotations": [
+      {
+        "classname": "Other Fish",
+        "bbox": [
+          289,
+          127,
+          575,
+          208
+        ],
+        "confidence": 0.5016968250274658
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175148683395_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175148683395_depth.npy",
+    "annotations": [
+      {
+        "classname": "Traffic cone",
+        "bbox": [
+          236,
+          172,
+          403,
+          444
+        ],
+        "confidence": 0.6689366102218628
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175218814784_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175218814784_depth.npy",
+    "annotations": [
+      {
+        "classname": "Traffic cone",
+        "bbox": [
+          220,
+          124,
+          384,
+          379
+        ],
+        "confidence": 0.978708803653717
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_174027746530_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_174027746530_depth.npy",
+    "annotations": [
+      {
+        "classname": "Chair",
+        "bbox": [
+          0,
+          0,
+          638,
+          477
+        ],
+        "confidence": 0.30236750841140747
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_170822933040_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_170822933040_depth.npy",
+    "annotations": [
+      {
+        "classname": "Apple",
+        "bbox": [
+          335,
+          91,
+          520,
+          264
+        ],
+        "confidence": 0.38666462898254395
+      },
+      {
+        "classname": "Apple",
+        "bbox": [
+          181,
+          176,
+          318,
+          315
+        ],
+        "confidence": 0.3536635637283325
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195621729462_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195621729462_depth.npy",
+    "annotations": [
+      {
+        "classname": "Sink",
+        "bbox": [
+          252,
+          155,
+          520,
+          210
+        ],
+        "confidence": 0.2899535596370697
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175012978125_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175012978125_depth.npy",
+    "annotations": [
+      {
+        "classname": "Traffic cone",
+        "bbox": [
+          176,
+          103,
+          315,
+          329
+        ],
+        "confidence": 0.9630124568939209
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_201919094971_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_201919094971_depth.npy",
+    "annotations": [
+      {
+        "classname": "Other Fish",
+        "bbox": [
+          175,
+          120,
+          353,
+          386
+        ],
+        "confidence": 0.6561602354049683
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175201427321_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175201427321_depth.npy",
+    "annotations": [
+      {
+        "classname": "Traffic cone",
+        "bbox": [
+          226,
+          53,
+          380,
+          302
+        ],
+        "confidence": 0.9889214038848877
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195333725586_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195333725586_depth.npy",
+    "annotations": [
+      {
+        "classname": "Bench",
+        "bbox": [
+          309,
+          139,
+          419,
+          393
+        ],
+        "confidence": 0.36307084560394287
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195855356951_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195855356951_depth.npy",
+    "annotations": [
+      {
+        "classname": "Other Fish",
+        "bbox": [
+          504,
+          180,
+          639,
+          391
+        ],
+        "confidence": 0.4009844660758972
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_180126840479_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_180126840479_depth.npy",
+    "annotations": [
+      {
+        "classname": "Truck",
+        "bbox": [
+          32,
+          114,
+          640,
+          379
+        ],
+        "confidence": 0.5868632793426514
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092845620674_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092845620674_depth.npy",
+    "annotations": [
+      {
+        "classname": "Plate",
+        "bbox": [
+          179,
+          0,
+          639,
+          477
+        ],
+        "confidence": 0.26717817783355713
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093738590440_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093738590440_depth.npy",
+    "annotations": [
+      {
+        "classname": "Picture/Frame",
+        "bbox": [
+          140,
+          394,
+          283,
+          480
+        ],
+        "confidence": 0.31491994857788086
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092726956163_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092726956163_depth.npy",
+    "annotations": [
+      {
+        "classname": "Barrel/bucket",
+        "bbox": [
+          48,
+          184,
+          105,
+          260
+        ],
+        "confidence": 0.7407970428466797
+      },
+      {
+        "classname": "Barrel/bucket",
+        "bbox": [
+          67,
+          271,
+          148,
+          378
+        ],
+        "confidence": 0.617353618144989
+      },
+      {
+        "classname": "Barrel/bucket",
+        "bbox": [
+          254,
+          127,
+          608,
+          480
+        ],
+        "confidence": 0.5115395784378052
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085835606033_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085835606033_depth.npy",
+    "annotations": [
+      {
+        "classname": "Glasses",
+        "bbox": [
+          0,
+          2,
+          472,
+          256
+        ],
+        "confidence": 0.3356342613697052
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_160840642348_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_160840642348_depth.npy",
+    "annotations": [
+      {
+        "classname": "Desk",
+        "bbox": [
+          6,
+          0,
+          640,
+          480
+        ],
+        "confidence": 0.3121332824230194
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_201108083954_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_201108083954_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          215,
+          0,
+          407,
+          153
+        ],
+        "confidence": 0.42458146810531616
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_194939065175_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_194939065175_depth.npy",
+    "annotations": [
+      {
+        "classname": "Skateboard",
+        "bbox": [
+          240,
+          21,
+          340,
+          344
+        ],
+        "confidence": 0.5316653847694397
+      },
+      {
+        "classname": "Scissors",
+        "bbox": [
+          239,
+          20,
+          340,
+          344
+        ],
+        "confidence": 0.386371374130249
+      },
+      {
+        "classname": "Remote",
+        "bbox": [
+          256,
+          21,
+          340,
+          123
+        ],
+        "confidence": 0.3833872377872467
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195015354287_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195015354287_depth.npy",
+    "annotations": [
+      {
+        "classname": "Traffic Light",
+        "bbox": [
+          238,
+          116,
+          341,
+          243
+        ],
+        "confidence": 0.7681468725204468
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092646062522_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092646062522_depth.npy",
+    "annotations": [
+      {
+        "classname": "Trash bin Can",
+        "bbox": [
+          0,
+          96,
+          343,
+          480
+        ],
+        "confidence": 0.6971529126167297
+      },
+      {
+        "classname": "Barrel/bucket",
+        "bbox": [
+          332,
+          261,
+          431,
+          311
+        ],
+        "confidence": 0.30930188298225403
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_160854179066_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_160854179066_depth.npy",
+    "annotations": [
+      {
+        "classname": "Plate",
+        "bbox": [
+          199,
+          134,
+          552,
+          330
+        ],
+        "confidence": 0.3474196195602417
+      },
+      {
+        "classname": "Desk",
+        "bbox": [
+          32,
+          1,
+          639,
+          480
+        ],
+        "confidence": 0.27017566561698914
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_194800968391_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_194800968391_depth.npy",
+    "annotations": [
+      {
+        "classname": "Skateboard",
+        "bbox": [
+          201,
+          237,
+          532,
+          324
+        ],
+        "confidence": 0.34313029050827026
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093223498343_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093223498343_depth.npy",
+    "annotations": [
+      {
+        "classname": "Ladder",
+        "bbox": [
+          78,
+          26,
+          267,
+          450
+        ],
+        "confidence": 0.38795605301856995
+      },
+      {
+        "classname": "Storage box",
+        "bbox": [
+          357,
+          141,
+          448,
+          231
+        ],
+        "confidence": 0.2652665972709656
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_185808115810_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_185808115810_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          68,
+          64,
+          481,
+          480
+        ],
+        "confidence": 0.9109799861907959
+      },
+      {
+        "classname": "Glasses",
+        "bbox": [
+          372,
+          99,
+          477,
+          181
+        ],
+        "confidence": 0.4976881742477417
+      },
+      {
+        "classname": "Glasses",
+        "bbox": [
+          374,
+          101,
+          472,
+          150
+        ],
+        "confidence": 0.4053646922111511
+      },
+      {
+        "classname": "Glasses",
+        "bbox": [
+          434,
+          99,
+          477,
+          183
+        ],
+        "confidence": 0.2526148855686188
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_185745010373_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_185745010373_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          0,
+          154,
+          376,
+          479
+        ],
+        "confidence": 0.5164746046066284
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175214483498_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175214483498_depth.npy",
+    "annotations": [
+      {
+        "classname": "High Heels",
+        "bbox": [
+          60,
+          44,
+          213,
+          304
+        ],
+        "confidence": 0.49862217903137207
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093334461237_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093334461237_depth.npy",
+    "annotations": [
+      {
+        "classname": "Refrigerator",
+        "bbox": [
+          512,
+          0,
+          640,
+          474
+        ],
+        "confidence": 0.6227942705154419
+      },
+      {
+        "classname": "Ladder",
+        "bbox": [
+          220,
+          70,
+          440,
+          478
+        ],
+        "confidence": 0.44586852192878723
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175501464696_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175501464696_depth.npy",
+    "annotations": [
+      {
+        "classname": "Storage box",
+        "bbox": [
+          607,
+          282,
+          639,
+          325
+        ],
+        "confidence": 0.4077976942062378
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_165440506510_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_165440506510_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          77,
+          0,
+          639,
+          478
+        ],
+        "confidence": 0.36189135909080505
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195725387480_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195725387480_depth.npy",
+    "annotations": [
+      {
+        "classname": "Boat",
+        "bbox": [
+          213,
+          152,
+          475,
+          242
+        ],
+        "confidence": 0.646482527256012
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175146457865_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175146457865_depth.npy",
+    "annotations": [
+      {
+        "classname": "Banana",
+        "bbox": [
+          0,
+          172,
+          188,
+          479
+        ],
+        "confidence": 0.6638383865356445
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195721716379_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195721716379_depth.npy",
+    "annotations": [
+      {
+        "classname": "Boat",
+        "bbox": [
+          132,
+          161,
+          426,
+          262
+        ],
+        "confidence": 0.5631543397903442
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_201022125661_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_201022125661_depth.npy",
+    "annotations": [
+      {
+        "classname": "Cup",
+        "bbox": [
+          334,
+          0,
+          626,
+          163
+        ],
+        "confidence": 0.43136775493621826
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085723706669_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085723706669_depth.npy",
+    "annotations": [
+      {
+        "classname": "Knife",
+        "bbox": [
+          111,
+          57,
+          574,
+          231
+        ],
+        "confidence": 0.29707905650138855
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175945305391_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175945305391_depth.npy",
+    "annotations": [
+      {
+        "classname": "Truck",
+        "bbox": [
+          160,
+          34,
+          639,
+          329
+        ],
+        "confidence": 0.2695762813091278
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175008808179_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175008808179_depth.npy",
+    "annotations": [
+      {
+        "classname": "Traffic cone",
+        "bbox": [
+          255,
+          129,
+          349,
+          280
+        ],
+        "confidence": 0.48264279961586
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093343618655_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093343618655_depth.npy",
+    "annotations": [
+      {
+        "classname": "Faucet",
+        "bbox": [
+          284,
+          187,
+          345,
+          254
+        ],
+        "confidence": 0.6337447762489319
+      },
+      {
+        "classname": "Oven",
+        "bbox": [
+          206,
+          232,
+          440,
+          479
+        ],
+        "confidence": 0.47470715641975403
+      },
+      {
+        "classname": "Faucet",
+        "bbox": [
+          285,
+          184,
+          326,
+          251
+        ],
+        "confidence": 0.30650031566619873
+      },
+      {
+        "classname": "Cabinet/shelf",
+        "bbox": [
+          508,
+          192,
+          619,
+          480
+        ],
+        "confidence": 0.2854776680469513
+      },
+      {
+        "classname": "Faucet",
+        "bbox": [
+          319,
+          197,
+          345,
+          253
+        ],
+        "confidence": 0.2725450098514557
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_201807837164_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_201807837164_depth.npy",
+    "annotations": [
+      {
+        "classname": "Bottle",
+        "bbox": [
+          124,
+          131,
+          304,
+          413
+        ],
+        "confidence": 0.5320352911949158
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_173952855414_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_173952855414_depth.npy",
+    "annotations": [
+      {
+        "classname": "Bathtub",
+        "bbox": [
+          0,
+          16,
+          640,
+          478
+        ],
+        "confidence": 0.3429819941520691
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_160739478059_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_160739478059_depth.npy",
+    "annotations": [
+      {
+        "classname": "Plate",
+        "bbox": [
+          107,
+          98,
+          547,
+          364
+        ],
+        "confidence": 0.4428538680076599
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_185947039115_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_185947039115_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          112,
+          0,
+          640,
+          480
+        ],
+        "confidence": 0.8890364170074463
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085836952305_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085836952305_depth.npy",
+    "annotations": [
+      {
+        "classname": "Glasses",
+        "bbox": [
+          39,
+          0,
+          551,
+          247
+        ],
+        "confidence": 0.32490265369415283
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_160829686391_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_160829686391_depth.npy",
+    "annotations": [
+      {
+        "classname": "Plate",
+        "bbox": [
+          292,
+          134,
+          638,
+          324
+        ],
+        "confidence": 0.40234437584877014
+      },
+      {
+        "classname": "Desk",
+        "bbox": [
+          1,
+          0,
+          640,
+          480
+        ],
+        "confidence": 0.3632141649723053
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_170826039840_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_170826039840_depth.npy",
+    "annotations": [
+      {
+        "classname": "Apple",
+        "bbox": [
+          141,
+          27,
+          328,
+          207
+        ],
+        "confidence": 0.29110828042030334
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_160844406703_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_160844406703_depth.npy",
+    "annotations": [
+      {
+        "classname": "Desk",
+        "bbox": [
+          1,
+          1,
+          640,
+          480
+        ],
+        "confidence": 0.3806386888027191
+      },
+      {
+        "classname": "Plate",
+        "bbox": [
+          324,
+          131,
+          640,
+          322
+        ],
+        "confidence": 0.2594681680202484
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_200858774850_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_200858774850_depth.npy",
+    "annotations": [
+      {
+        "classname": "Giraffe",
+        "bbox": [
+          214,
+          73,
+          434,
+          385
+        ],
+        "confidence": 0.2837958037853241
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175926257062_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175926257062_depth.npy",
+    "annotations": [
+      {
+        "classname": "Truck",
+        "bbox": [
+          16,
+          77,
+          640,
+          310
+        ],
+        "confidence": 0.42892974615097046
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093618575290_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093618575290_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          13,
+          1,
+          398,
+          478
+        ],
+        "confidence": 0.737487256526947
+      },
+      {
+        "classname": "Slippers",
+        "bbox": [
+          314,
+          387,
+          405,
+          480
+        ],
+        "confidence": 0.432228147983551
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_194833946829_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_194833946829_depth.npy",
+    "annotations": [
+      {
+        "classname": "Cell Phone",
+        "bbox": [
+          211,
+          55,
+          290,
+          155
+        ],
+        "confidence": 0.5006166100502014
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093601323105_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093601323105_depth.npy",
+    "annotations": [
+      {
+        "classname": "Street Lights",
+        "bbox": [
+          419,
+          194,
+          534,
+          480
+        ],
+        "confidence": 0.31310829520225525
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_200105156258_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_200105156258_depth.npy",
+    "annotations": [
+      {
+        "classname": "Cell Phone",
+        "bbox": [
+          204,
+          295,
+          367,
+          448
+        ],
+        "confidence": 0.3447842001914978
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_174004449454_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_174004449454_depth.npy",
+    "annotations": [
+      {
+        "classname": "Street Lights",
+        "bbox": [
+          396,
+          4,
+          426,
+          140
+        ],
+        "confidence": 0.6158353686332703
+      },
+      {
+        "classname": "Car",
+        "bbox": [
+          108,
+          117,
+          144,
+          134
+        ],
+        "confidence": 0.3680236041545868
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092851296654_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092851296654_depth.npy",
+    "annotations": [
+      {
+        "classname": "Lamp",
+        "bbox": [
+          197,
+          331,
+          252,
+          377
+        ],
+        "confidence": 0.34410229325294495
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_185937457126_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_185937457126_depth.npy",
+    "annotations": [
+      {
+        "classname": "Monitor/TV",
+        "bbox": [
+          336,
+          254,
+          370,
+          276
+        ],
+        "confidence": 0.501380205154419
+      },
+      {
+        "classname": "Chair",
+        "bbox": [
+          419,
+          256,
+          460,
+          302
+        ],
+        "confidence": 0.4889122545719147
+      },
+      {
+        "classname": "Monitor/TV",
+        "bbox": [
+          190,
+          83,
+          293,
+          148
+        ],
+        "confidence": 0.4852859377861023
+      },
+      {
+        "classname": "Chair",
+        "bbox": [
+          424,
+          373,
+          587,
+          479
+        ],
+        "confidence": 0.4563445746898651
+      },
+      {
+        "classname": "Chair",
+        "bbox": [
+          518,
+          303,
+          597,
+          349
+        ],
+        "confidence": 0.41174694895744324
+      },
+      {
+        "classname": "Chair",
+        "bbox": [
+          323,
+          327,
+          405,
+          375
+        ],
+        "confidence": 0.4048805236816406
+      },
+      {
+        "classname": "Chair",
+        "bbox": [
+          52,
+          427,
+          196,
+          479
+        ],
+        "confidence": 0.3554916977882385
+      },
+      {
+        "classname": "Trash bin Can",
+        "bbox": [
+          149,
+          317,
+          171,
+          354
+        ],
+        "confidence": 0.33657699823379517
+      },
+      {
+        "classname": "Chair",
+        "bbox": [
+          343,
+          311,
+          385,
+          330
+        ],
+        "confidence": 0.3074202537536621
+      },
+      {
+        "classname": "Chair",
+        "bbox": [
+          148,
+          354,
+          225,
+          457
+        ],
+        "confidence": 0.29844123125076294
+      },
+      {
+        "classname": "Chair",
+        "bbox": [
+          149,
+          355,
+          225,
+          399
+        ],
+        "confidence": 0.2969805896282196
+      },
+      {
+        "classname": "Chair",
+        "bbox": [
+          440,
+          298,
+          484,
+          317
+        ],
+        "confidence": 0.2701691687107086
+      },
+      {
+        "classname": "Chair",
+        "bbox": [
+          203,
+          327,
+          247,
+          347
+        ],
+        "confidence": 0.26390376687049866
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092718681483_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092718681483_depth.npy",
+    "annotations": [
+      {
+        "classname": "Barrel/bucket",
+        "bbox": [
+          24,
+          282,
+          99,
+          382
+        ],
+        "confidence": 0.7408624887466431
+      },
+      {
+        "classname": "Barrel/bucket",
+        "bbox": [
+          32,
+          199,
+          87,
+          272
+        ],
+        "confidence": 0.656244158744812
+      },
+      {
+        "classname": "Barrel/bucket",
+        "bbox": [
+          177,
+          169,
+          493,
+          479
+        ],
+        "confidence": 0.4979926347732544
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_200657490937_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_200657490937_depth.npy",
+    "annotations": [
+      {
+        "classname": "Skateboard",
+        "bbox": [
+          115,
+          183,
+          515,
+          451
+        ],
+        "confidence": 0.36328360438346863
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_171016162725_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_171016162725_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          0,
+          0,
+          638,
+          477
+        ],
+        "confidence": 0.29925408959388733
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_170808393796_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_170808393796_depth.npy",
+    "annotations": [
+      {
+        "classname": "Apple",
+        "bbox": [
+          387,
+          151,
+          573,
+          327
+        ],
+        "confidence": 0.6024971604347229
+      },
+      {
+        "classname": "Apple",
+        "bbox": [
+          422,
+          327,
+          627,
+          480
+        ],
+        "confidence": 0.43748781085014343
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_161643287026_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_161643287026_depth.npy",
+    "annotations": [
+      {
+        "classname": "Bench",
+        "bbox": [
+          1,
+          0,
+          631,
+          471
+        ],
+        "confidence": 0.26500341296195984
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_160756251575_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_160756251575_depth.npy",
+    "annotations": [
+      {
+        "classname": "Plate",
+        "bbox": [
+          241,
+          119,
+          611,
+          308
+        ],
+        "confidence": 0.3383890688419342
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_180030186777_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_180030186777_depth.npy",
+    "annotations": [
+      {
+        "classname": "Monitor/TV",
+        "bbox": [
+          430,
+          133,
+          595,
+          247
+        ],
+        "confidence": 0.3031478822231293
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_174518128539_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_174518128539_depth.npy",
+    "annotations": [
+      {
+        "classname": "Laptop",
+        "bbox": [
+          0,
+          259,
+          638,
+          480
+        ],
+        "confidence": 0.3328664302825928
+      },
+      {
+        "classname": "Laptop",
+        "bbox": [
+          0,
+          109,
+          640,
+          480
+        ],
+        "confidence": 0.2618553042411804
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195912878082_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195912878082_depth.npy",
+    "annotations": [
+      {
+        "classname": "Cell Phone",
+        "bbox": [
+          290,
+          270,
+          432,
+          433
+        ],
+        "confidence": 0.6009481549263
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_160734944673_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_160734944673_depth.npy",
+    "annotations": [
+      {
+        "classname": "Plate",
+        "bbox": [
+          0,
+          6,
+          471,
+          263
+        ],
+        "confidence": 0.76473069190979
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092937327763_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092937327763_depth.npy",
+    "annotations": [
+      {
+        "classname": "Car",
+        "bbox": [
+          282,
+          123,
+          639,
+          350
+        ],
+        "confidence": 0.6719784736633301
+      },
+      {
+        "classname": "SUV",
+        "bbox": [
+          283,
+          122,
+          640,
+          349
+        ],
+        "confidence": 0.44574499130249023
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085923814118_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085923814118_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          2,
+          0,
+          639,
+          477
+        ],
+        "confidence": 0.39816564321517944
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085942698403_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085942698403_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          64,
+          0,
+          638,
+          479
+        ],
+        "confidence": 0.41015946865081787
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175200360476_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175200360476_depth.npy",
+    "annotations": [
+      {
+        "classname": "Traffic cone",
+        "bbox": [
+          246,
+          8,
+          400,
+          306
+        ],
+        "confidence": 0.9948965907096863
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_170907494530_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_170907494530_depth.npy",
+    "annotations": [
+      {
+        "classname": "Apple",
+        "bbox": [
+          427,
+          146,
+          609,
+          324
+        ],
+        "confidence": 0.7278680205345154
+      },
+      {
+        "classname": "Apple",
+        "bbox": [
+          132,
+          135,
+          328,
+          323
+        ],
+        "confidence": 0.6748119592666626
+      },
+      {
+        "classname": "Apple",
+        "bbox": [
+          494,
+          31,
+          640,
+          208
+        ],
+        "confidence": 0.37792035937309265
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_185942177257_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_185942177257_depth.npy",
+    "annotations": [
+      {
+        "classname": "Blackboard/Whiteboard",
+        "bbox": [
+          332,
+          161,
+          419,
+          237
+        ],
+        "confidence": 0.5063450336456299
+      },
+      {
+        "classname": "Chair",
+        "bbox": [
+          174,
+          310,
+          342,
+          479
+        ],
+        "confidence": 0.4755663573741913
+      },
+      {
+        "classname": "Monitor/TV",
+        "bbox": [
+          93,
+          177,
+          128,
+          197
+        ],
+        "confidence": 0.4470495581626892
+      },
+      {
+        "classname": "Chair",
+        "bbox": [
+          412,
+          299,
+          566,
+          468
+        ],
+        "confidence": 0.40904420614242554
+      },
+      {
+        "classname": "Chair",
+        "bbox": [
+          319,
+          240,
+          357,
+          255
+        ],
+        "confidence": 0.4090060591697693
+      },
+      {
+        "classname": "Chair",
+        "bbox": [
+          275,
+          257,
+          342,
+          291
+        ],
+        "confidence": 0.40591368079185486
+      },
+      {
+        "classname": "Desk",
+        "bbox": [
+          1,
+          285,
+          585,
+          476
+        ],
+        "confidence": 0.39827558398246765
+      },
+      {
+        "classname": "Chair",
+        "bbox": [
+          391,
+          240,
+          425,
+          255
+        ],
+        "confidence": 0.3592517673969269
+      },
+      {
+        "classname": "Chair",
+        "bbox": [
+          87,
+          258,
+          165,
+          298
+        ],
+        "confidence": 0.34458112716674805
+      },
+      {
+        "classname": "Monitor/TV",
+        "bbox": [
+          546,
+          223,
+          621,
+          291
+        ],
+        "confidence": 0.28519806265830994
+      },
+      {
+        "classname": "Chair",
+        "bbox": [
+          200,
+          240,
+          243,
+          255
+        ],
+        "confidence": 0.2831903398036957
+      },
+      {
+        "classname": "Chair",
+        "bbox": [
+          425,
+          256,
+          485,
+          287
+        ],
+        "confidence": 0.277551531791687
+      },
+      {
+        "classname": "Chair",
+        "bbox": [
+          97,
+          239,
+          144,
+          257
+        ],
+        "confidence": 0.2665095925331116
+      },
+      {
+        "classname": "Chair",
+        "bbox": [
+          183,
+          194,
+          219,
+          239
+        ],
+        "confidence": 0.250385046005249
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_185924049396_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_185924049396_depth.npy",
+    "annotations": [
+      {
+        "classname": "Laptop",
+        "bbox": [
+          0,
+          277,
+          301,
+          480
+        ],
+        "confidence": 0.7061085104942322
+      },
+      {
+        "classname": "Mouse",
+        "bbox": [
+          0,
+          349,
+          35,
+          382
+        ],
+        "confidence": 0.4280821979045868
+      },
+      {
+        "classname": "Keyboard",
+        "bbox": [
+          292,
+          415,
+          425,
+          480
+        ],
+        "confidence": 0.42202523350715637
+      },
+      {
+        "classname": "Chair",
+        "bbox": [
+          561,
+          140,
+          611,
+          158
+        ],
+        "confidence": 0.3931899666786194
+      },
+      {
+        "classname": "Radiator",
+        "bbox": [
+          0,
+          178,
+          103,
+          344
+        ],
+        "confidence": 0.38982781767845154
+      },
+      {
+        "classname": "Chair",
+        "bbox": [
+          504,
+          161,
+          581,
+          196
+        ],
+        "confidence": 0.3560490608215332
+      },
+      {
+        "classname": "Desk",
+        "bbox": [
+          0,
+          303,
+          319,
+          479
+        ],
+        "confidence": 0.35351935029029846
+      },
+      {
+        "classname": "Chair",
+        "bbox": [
+          485,
+          211,
+          538,
+          240
+        ],
+        "confidence": 0.32245779037475586
+      },
+      {
+        "classname": "Laptop",
+        "bbox": [
+          0,
+          275,
+          632,
+          480
+        ],
+        "confidence": 0.31901291012763977
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175938738538_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175938738538_depth.npy",
+    "annotations": [
+      {
+        "classname": "Truck",
+        "bbox": [
+          94,
+          67,
+          640,
+          350
+        ],
+        "confidence": 0.3473176658153534
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175118950824_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175118950824_depth.npy",
+    "annotations": [
+      {
+        "classname": "Traffic cone",
+        "bbox": [
+          271,
+          105,
+          395,
+          313
+        ],
+        "confidence": 0.9980185031890869
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175625135839_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175625135839_depth.npy",
+    "annotations": [
+      {
+        "classname": "Storage box",
+        "bbox": [
+          608,
+          240,
+          639,
+          281
+        ],
+        "confidence": 0.2675483524799347
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093406808966_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093406808966_depth.npy",
+    "annotations": [
+      {
+        "classname": "Cabinet/shelf",
+        "bbox": [
+          0,
+          57,
+          244,
+          479
+        ],
+        "confidence": 0.4333837926387787
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093623328769_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093623328769_depth.npy",
+    "annotations": [
+      {
+        "classname": "Street Lights",
+        "bbox": [
+          304,
+          93,
+          417,
+          478
+        ],
+        "confidence": 0.26396211981773376
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_185840339599_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_185840339599_depth.npy",
+    "annotations": [
+      {
+        "classname": "Laptop",
+        "bbox": [
+          147,
+          109,
+          619,
+          480
+        ],
+        "confidence": 0.8715958595275879
+      },
+      {
+        "classname": "Radiator",
+        "bbox": [
+          0,
+          85,
+          275,
+          278
+        ],
+        "confidence": 0.8695414662361145
+      },
+      {
+        "classname": "Desk",
+        "bbox": [
+          1,
+          178,
+          628,
+          479
+        ],
+        "confidence": 0.8437926769256592
+      },
+      {
+        "classname": "Pen/Pencil",
+        "bbox": [
+          5,
+          304,
+          148,
+          360
+        ],
+        "confidence": 0.5089461207389832
+      },
+      {
+        "classname": "Keyboard",
+        "bbox": [
+          234,
+          232,
+          305,
+          290
+        ],
+        "confidence": 0.43905434012413025
+      },
+      {
+        "classname": "Mouse",
+        "bbox": [
+          173,
+          219,
+          236,
+          240
+        ],
+        "confidence": 0.25125589966773987
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_161619581878_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_161619581878_depth.npy",
+    "annotations": [
+      {
+        "classname": "Bench",
+        "bbox": [
+          0,
+          1,
+          632,
+          480
+        ],
+        "confidence": 0.35706451535224915
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085721468637_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085721468637_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          2,
+          60,
+          640,
+          479
+        ],
+        "confidence": 0.34389910101890564
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_091209907219_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_091209907219_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          1,
+          0,
+          634,
+          479
+        ],
+        "confidence": 0.4103659391403198
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092659462428_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092659462428_depth.npy",
+    "annotations": [
+      {
+        "classname": "Barrel/bucket",
+        "bbox": [
+          0,
+          124,
+          68,
+          234
+        ],
+        "confidence": 0.7026858329772949
+      },
+      {
+        "classname": "Barrel/bucket",
+        "bbox": [
+          0,
+          34,
+          48,
+          120
+        ],
+        "confidence": 0.6642322540283203
+      },
+      {
+        "classname": "Barrel/bucket",
+        "bbox": [
+          164,
+          0,
+          535,
+          439
+        ],
+        "confidence": 0.43969857692718506
+      },
+      {
+        "classname": "Trash bin Can",
+        "bbox": [
+          163,
+          1,
+          540,
+          437
+        ],
+        "confidence": 0.36578062176704407
+      },
+      {
+        "classname": "Barrel/bucket",
+        "bbox": [
+          488,
+          195,
+          601,
+          249
+        ],
+        "confidence": 0.2616400420665741
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_200103913796_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_200103913796_depth.npy",
+    "annotations": [
+      {
+        "classname": "Surfboard",
+        "bbox": [
+          212,
+          311,
+          380,
+          455
+        ],
+        "confidence": 0.3009625971317291
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_160800943512_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_160800943512_depth.npy",
+    "annotations": [
+      {
+        "classname": "Plate",
+        "bbox": [
+          269,
+          112,
+          639,
+          303
+        ],
+        "confidence": 0.5229339003562927
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195802113566_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195802113566_depth.npy",
+    "annotations": [
+      {
+        "classname": "Boat",
+        "bbox": [
+          220,
+          189,
+          473,
+          265
+        ],
+        "confidence": 0.3786368668079376
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_170927228562_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_170927228562_depth.npy",
+    "annotations": [
+      {
+        "classname": "Lamp",
+        "bbox": [
+          320,
+          374,
+          430,
+          479
+        ],
+        "confidence": 0.3535422384738922
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_200112553432_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_200112553432_depth.npy",
+    "annotations": [
+      {
+        "classname": "Boots",
+        "bbox": [
+          1,
+          304,
+          256,
+          391
+        ],
+        "confidence": 0.2610136568546295
+      },
+      {
+        "classname": "Skateboard",
+        "bbox": [
+          249,
+          211,
+          428,
+          354
+        ],
+        "confidence": 0.2508496940135956
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_185853685617_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_185853685617_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          1,
+          29,
+          602,
+          475
+        ],
+        "confidence": 0.3554365932941437
+      },
+      {
+        "classname": "Plate",
+        "bbox": [
+          521,
+          292,
+          639,
+          430
+        ],
+        "confidence": 0.3286423683166504
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092908930189_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092908930189_depth.npy",
+    "annotations": [
+      {
+        "classname": "Traffic cone",
+        "bbox": [
+          453,
+          285,
+          464,
+          305
+        ],
+        "confidence": 0.6699058413505554
+      },
+      {
+        "classname": "Truck",
+        "bbox": [
+          199,
+          217,
+          445,
+          300
+        ],
+        "confidence": 0.6182461977005005
+      },
+      {
+        "classname": "Car",
+        "bbox": [
+          53,
+          302,
+          111,
+          332
+        ],
+        "confidence": 0.2759704887866974
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_090418166276_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_090418166276_depth.npy",
+    "annotations": [
+      {
+        "classname": "Bowl/Basin",
+        "bbox": [
+          0,
+          0,
+          638,
+          478
+        ],
+        "confidence": 0.30683815479278564
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093553146471_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093553146471_depth.npy",
+    "annotations": [
+      {
+        "classname": "Street Lights",
+        "bbox": [
+          340,
+          111,
+          418,
+          480
+        ],
+        "confidence": 0.27578577399253845
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195019043323_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195019043323_depth.npy",
+    "annotations": [
+      {
+        "classname": "Traffic Light",
+        "bbox": [
+          284,
+          70,
+          390,
+          209
+        ],
+        "confidence": 0.836412787437439
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_201639268552_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_201639268552_depth.npy",
+    "annotations": [
+      {
+        "classname": "Bottle",
+        "bbox": [
+          374,
+          230,
+          528,
+          477
+        ],
+        "confidence": 0.4794521629810333
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195014135970_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195014135970_depth.npy",
+    "annotations": [
+      {
+        "classname": "Traffic Light",
+        "bbox": [
+          261,
+          102,
+          362,
+          225
+        ],
+        "confidence": 0.8783637285232544
+      },
+      {
+        "classname": "Skateboard",
+        "bbox": [
+          249,
+          113,
+          363,
+          479
+        ],
+        "confidence": 0.27186936140060425
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175206028984_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175206028984_depth.npy",
+    "annotations": [
+      {
+        "classname": "Traffic cone",
+        "bbox": [
+          127,
+          123,
+          281,
+          384
+        ],
+        "confidence": 0.9658278822898865
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_200140670727_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_200140670727_depth.npy",
+    "annotations": [
+      {
+        "classname": "Cell Phone",
+        "bbox": [
+          283,
+          294,
+          444,
+          438
+        ],
+        "confidence": 0.2984524071216583
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_091220470945_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_091220470945_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          1,
+          0,
+          640,
+          480
+        ],
+        "confidence": 0.3807530403137207
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_201647639295_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_201647639295_depth.npy",
+    "annotations": [
+      {
+        "classname": "Bottle",
+        "bbox": [
+          395,
+          169,
+          546,
+          409
+        ],
+        "confidence": 0.3795236349105835
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_170905077210_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_170905077210_depth.npy",
+    "annotations": [
+      {
+        "classname": "Apple",
+        "bbox": [
+          0,
+          222,
+          86,
+          394
+        ],
+        "confidence": 0.2658240497112274
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195618352979_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195618352979_depth.npy",
+    "annotations": [
+      {
+        "classname": "Boat",
+        "bbox": [
+          321,
+          105,
+          585,
+          184
+        ],
+        "confidence": 0.32387712597846985
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175141544777_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175141544777_depth.npy",
+    "annotations": [
+      {
+        "classname": "Traffic cone",
+        "bbox": [
+          231,
+          108,
+          413,
+          433
+        ],
+        "confidence": 0.8233063220977783
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_201809056712_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_201809056712_depth.npy",
+    "annotations": [
+      {
+        "classname": "Bottle",
+        "bbox": [
+          186,
+          149,
+          359,
+          428
+        ],
+        "confidence": 0.4363211691379547
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195249333295_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195249333295_depth.npy",
+    "annotations": [
+      {
+        "classname": "Knife",
+        "bbox": [
+          256,
+          99,
+          380,
+          404
+        ],
+        "confidence": 0.3200737535953522
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_160852966176_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_160852966176_depth.npy",
+    "annotations": [
+      {
+        "classname": "Plate",
+        "bbox": [
+          168,
+          145,
+          514,
+          340
+        ],
+        "confidence": 0.4301696717739105
+      },
+      {
+        "classname": "Desk",
+        "bbox": [
+          5,
+          0,
+          639,
+          480
+        ],
+        "confidence": 0.3107600212097168
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_200403737373_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_200403737373_depth.npy",
+    "annotations": [
+      {
+        "classname": "Other Fish",
+        "bbox": [
+          62,
+          2,
+          349,
+          130
+        ],
+        "confidence": 0.4629315137863159
+      },
+      {
+        "classname": "Other Fish",
+        "bbox": [
+          114,
+          173,
+          366,
+          221
+        ],
+        "confidence": 0.3673368990421295
+      },
+      {
+        "classname": "Other Fish",
+        "bbox": [
+          2,
+          2,
+          361,
+          223
+        ],
+        "confidence": 0.293826162815094
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085919460758_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085919460758_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          1,
+          0,
+          640,
+          479
+        ],
+        "confidence": 0.34502896666526794
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092918359553_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092918359553_depth.npy",
+    "annotations": [
+      {
+        "classname": "Car",
+        "bbox": [
+          420,
+          29,
+          640,
+          480
+        ],
+        "confidence": 0.510817289352417
+      },
+      {
+        "classname": "Van",
+        "bbox": [
+          420,
+          7,
+          639,
+          479
+        ],
+        "confidence": 0.4292760193347931
+      },
+      {
+        "classname": "Potted Plant",
+        "bbox": [
+          332,
+          228,
+          371,
+          272
+        ],
+        "confidence": 0.252407968044281
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_194752986289_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_194752986289_depth.npy",
+    "annotations": [
+      {
+        "classname": "Remote",
+        "bbox": [
+          482,
+          100,
+          638,
+          257
+        ],
+        "confidence": 0.2843918204307556
+      },
+      {
+        "classname": "Cell Phone",
+        "bbox": [
+          483,
+          100,
+          639,
+          257
+        ],
+        "confidence": 0.27866700291633606
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_170950633526_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_170950633526_depth.npy",
+    "annotations": [
+      {
+        "classname": "Apple",
+        "bbox": [
+          270,
+          148,
+          432,
+          320
+        ],
+        "confidence": 0.719092845916748
+      },
+      {
+        "classname": "Apple",
+        "bbox": [
+          482,
+          114,
+          625,
+          336
+        ],
+        "confidence": 0.5787022709846497
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_160749211443_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_160749211443_depth.npy",
+    "annotations": [
+      {
+        "classname": "Plate",
+        "bbox": [
+          144,
+          0,
+          630,
+          176
+        ],
+        "confidence": 0.6894052028656006
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_194815265641_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_194815265641_depth.npy",
+    "annotations": [
+      {
+        "classname": "Skateboard",
+        "bbox": [
+          267,
+          269,
+          587,
+          390
+        ],
+        "confidence": 0.7909579277038574
+      },
+      {
+        "classname": "Remote",
+        "bbox": [
+          464,
+          268,
+          585,
+          354
+        ],
+        "confidence": 0.3271985948085785
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175220011459_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175220011459_depth.npy",
+    "annotations": [
+      {
+        "classname": "High Heels",
+        "bbox": [
+          188,
+          189,
+          338,
+          413
+        ],
+        "confidence": 0.41185054183006287
+      },
+      {
+        "classname": "Banana",
+        "bbox": [
+          189,
+          189,
+          338,
+          413
+        ],
+        "confidence": 0.3505267798900604
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_200135705217_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_200135705217_depth.npy",
+    "annotations": [
+      {
+        "classname": "Skateboard",
+        "bbox": [
+          283,
+          200,
+          504,
+          382
+        ],
+        "confidence": 0.26908814907073975
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195010633464_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195010633464_depth.npy",
+    "annotations": [
+      {
+        "classname": "Traffic Light",
+        "bbox": [
+          259,
+          70,
+          363,
+          199
+        ],
+        "confidence": 0.3937862515449524
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085551292081_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085551292081_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          0,
+          62,
+          639,
+          479
+        ],
+        "confidence": 0.29251956939697266
+      },
+      {
+        "classname": "Scissors",
+        "bbox": [
+          0,
+          71,
+          639,
+          478
+        ],
+        "confidence": 0.2803245484828949
+      },
+      {
+        "classname": "Person",
+        "bbox": [
+          443,
+          265,
+          640,
+          480
+        ],
+        "confidence": 0.2604965269565582
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085824825816_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085824825816_depth.npy",
+    "annotations": [
+      {
+        "classname": "Spoon",
+        "bbox": [
+          246,
+          64,
+          587,
+          358
+        ],
+        "confidence": 0.2707473933696747
+      },
+      {
+        "classname": "Knife",
+        "bbox": [
+          0,
+          4,
+          298,
+          171
+        ],
+        "confidence": 0.25706177949905396
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_194749695490_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_194749695490_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          0,
+          0,
+          622,
+          477
+        ],
+        "confidence": 0.3009644150733948
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085749169058_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085749169058_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          1,
+          1,
+          638,
+          477
+        ],
+        "confidence": 0.4165920615196228
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092850192994_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092850192994_depth.npy",
+    "annotations": [
+      {
+        "classname": "Airplane",
+        "bbox": [
+          0,
+          338,
+          639,
+          479
+        ],
+        "confidence": 0.25300928950309753
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_170807210425_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_170807210425_depth.npy",
+    "annotations": [
+      {
+        "classname": "Apple",
+        "bbox": [
+          390,
+          195,
+          588,
+          387
+        ],
+        "confidence": 0.505570650100708
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_165602763383_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_165602763383_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          2,
+          0,
+          637,
+          478
+        ],
+        "confidence": 0.5841754078865051
+      },
+      {
+        "classname": "Person",
+        "bbox": [
+          267,
+          0,
+          639,
+          477
+        ],
+        "confidence": 0.33152884244918823
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175823596742_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175823596742_depth.npy",
+    "annotations": [
+      {
+        "classname": "Truck",
+        "bbox": [
+          102,
+          64,
+          549,
+          416
+        ],
+        "confidence": 0.3349721431732178
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_170830804504_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_170830804504_depth.npy",
+    "annotations": [
+      {
+        "classname": "Lamp",
+        "bbox": [
+          167,
+          326,
+          280,
+          440
+        ],
+        "confidence": 0.2704806327819824
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175245763240_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175245763240_depth.npy",
+    "annotations": [
+      {
+        "classname": "Banana",
+        "bbox": [
+          253,
+          255,
+          448,
+          480
+        ],
+        "confidence": 0.2920558750629425
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_200617760839_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_200617760839_depth.npy",
+    "annotations": [
+      {
+        "classname": "Skateboard",
+        "bbox": [
+          60,
+          297,
+          498,
+          479
+        ],
+        "confidence": 0.5696042776107788
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195609088616_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195609088616_depth.npy",
+    "annotations": [
+      {
+        "classname": "Boat",
+        "bbox": [
+          284,
+          194,
+          571,
+          257
+        ],
+        "confidence": 0.39571887254714966
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175115346305_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175115346305_depth.npy",
+    "annotations": [
+      {
+        "classname": "Traffic cone",
+        "bbox": [
+          272,
+          175,
+          371,
+          340
+        ],
+        "confidence": 0.9787136912345886
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175215486242_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175215486242_depth.npy",
+    "annotations": [
+      {
+        "classname": "High Heels",
+        "bbox": [
+          0,
+          107,
+          154,
+          383
+        ],
+        "confidence": 0.3181096315383911
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_194913128375_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_194913128375_depth.npy",
+    "annotations": [
+      {
+        "classname": "Traffic Light",
+        "bbox": [
+          233,
+          88,
+          316,
+          178
+        ],
+        "confidence": 0.34047332406044006
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_165322714433_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_165322714433_depth.npy",
+    "annotations": [
+      {
+        "classname": "Laptop",
+        "bbox": [
+          0,
+          260,
+          638,
+          479
+        ],
+        "confidence": 0.27385202050209045
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085720277955_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085720277955_depth.npy",
+    "annotations": [
+      {
+        "classname": "Knife",
+        "bbox": [
+          0,
+          111,
+          601,
+          172
+        ],
+        "confidence": 0.2585616707801819
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_200651485790_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_200651485790_depth.npy",
+    "annotations": [
+      {
+        "classname": "Skateboard",
+        "bbox": [
+          77,
+          177,
+          490,
+          438
+        ],
+        "confidence": 0.2760094702243805
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_160834490478_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_160834490478_depth.npy",
+    "annotations": [
+      {
+        "classname": "Plate",
+        "bbox": [
+          284,
+          146,
+          639,
+          336
+        ],
+        "confidence": 0.2796110212802887
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175243526817_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175243526817_depth.npy",
+    "annotations": [
+      {
+        "classname": "Traffic cone",
+        "bbox": [
+          233,
+          132,
+          403,
+          364
+        ],
+        "confidence": 0.2551317811012268
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085917269744_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085917269744_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          0,
+          0,
+          634,
+          477
+        ],
+        "confidence": 0.305021733045578
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_185738760241_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_185738760241_depth.npy",
+    "annotations": [
+      {
+        "classname": "Surfboard",
+        "bbox": [
+          355,
+          261,
+          441,
+          388
+        ],
+        "confidence": 0.2899385392665863
+      },
+      {
+        "classname": "Power outlet",
+        "bbox": [
+          355,
+          261,
+          440,
+          390
+        ],
+        "confidence": 0.2834441661834717
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_160755091155_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_160755091155_depth.npy",
+    "annotations": [
+      {
+        "classname": "Plate",
+        "bbox": [
+          252,
+          165,
+          607,
+          348
+        ],
+        "confidence": 0.5868681073188782
+      },
+      {
+        "classname": "Desk",
+        "bbox": [
+          0,
+          1,
+          635,
+          478
+        ],
+        "confidence": 0.43455103039741516
+      },
+      {
+        "classname": "Chair",
+        "bbox": [
+          1,
+          0,
+          209,
+          76
+        ],
+        "confidence": 0.3335040807723999
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092910111130_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092910111130_depth.npy",
+    "annotations": [
+      {
+        "classname": "Traffic cone",
+        "bbox": [
+          468,
+          295,
+          481,
+          317
+        ],
+        "confidence": 0.5873284339904785
+      },
+      {
+        "classname": "Traffic cone",
+        "bbox": [
+          470,
+          295,
+          478,
+          315
+        ],
+        "confidence": 0.4542910158634186
+      },
+      {
+        "classname": "Truck",
+        "bbox": [
+          309,
+          222,
+          461,
+          310
+        ],
+        "confidence": 0.45172855257987976
+      },
+      {
+        "classname": "Truck",
+        "bbox": [
+          207,
+          222,
+          461,
+          307
+        ],
+        "confidence": 0.2937457263469696
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175109375478_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175109375478_depth.npy",
+    "annotations": [
+      {
+        "classname": "Traffic cone",
+        "bbox": [
+          273,
+          271,
+          362,
+          427
+        ],
+        "confidence": 0.9948984980583191
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_200111363830_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_200111363830_depth.npy",
+    "annotations": [
+      {
+        "classname": "Skateboard",
+        "bbox": [
+          258,
+          210,
+          427,
+          341
+        ],
+        "confidence": 0.27699363231658936
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085419516100_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085419516100_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          1,
+          1,
+          639,
+          478
+        ],
+        "confidence": 0.398514986038208
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085659428781_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085659428781_depth.npy",
+    "annotations": [
+      {
+        "classname": "Knife",
+        "bbox": [
+          61,
+          49,
+          574,
+          246
+        ],
+        "confidence": 0.5405299067497253
+      },
+      {
+        "classname": "Scissors",
+        "bbox": [
+          50,
+          48,
+          579,
+          248
+        ],
+        "confidence": 0.48420006036758423
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175645951053_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175645951053_depth.npy",
+    "annotations": [
+      {
+        "classname": "Handbag/Satchel",
+        "bbox": [
+          191,
+          321,
+          330,
+          404
+        ],
+        "confidence": 0.28052178025245667
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085920576651_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085920576651_depth.npy",
+    "annotations": [
+      {
+        "classname": "Scissors",
+        "bbox": [
+          390,
+          239,
+          449,
+          478
+        ],
+        "confidence": 0.2545402944087982
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175633572682_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175633572682_depth.npy",
+    "annotations": [
+      {
+        "classname": "Handbag/Satchel",
+        "bbox": [
+          241,
+          333,
+          382,
+          417
+        ],
+        "confidence": 0.2862549424171448
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_170924927279_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_170924927279_depth.npy",
+    "annotations": [
+      {
+        "classname": "Cake",
+        "bbox": [
+          427,
+          198,
+          553,
+          321
+        ],
+        "confidence": 0.27005934715270996
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_201912883859_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_201912883859_depth.npy",
+    "annotations": [
+      {
+        "classname": "Traffic Light",
+        "bbox": [
+          213,
+          104,
+          441,
+          478
+        ],
+        "confidence": 0.25156885385513306
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195025258395_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195025258395_depth.npy",
+    "annotations": [
+      {
+        "classname": "Traffic Light",
+        "bbox": [
+          286,
+          27,
+          389,
+          159
+        ],
+        "confidence": 0.28971296548843384
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_185930052445_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_185930052445_depth.npy",
+    "annotations": [
+      {
+        "classname": "Radiator",
+        "bbox": [
+          237,
+          26,
+          584,
+          291
+        ],
+        "confidence": 0.6142025589942932
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_170908697358_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_170908697358_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          0,
+          0,
+          639,
+          479
+        ],
+        "confidence": 0.3098118305206299
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085349816091_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_085349816091_depth.npy",
+    "annotations": [
+      {
+        "classname": "Couch",
+        "bbox": [
+          0,
+          0,
+          637,
+          432
+        ],
+        "confidence": 0.30430763959884644
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092644843753_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092644843753_depth.npy",
+    "annotations": [
+      {
+        "classname": "Trash bin Can",
+        "bbox": [
+          42,
+          93,
+          395,
+          480
+        ],
+        "confidence": 0.533524751663208
+      },
+      {
+        "classname": "Barrel/bucket",
+        "bbox": [
+          40,
+          91,
+          396,
+          478
+        ],
+        "confidence": 0.4158978760242462
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_185941155722_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_185941155722_depth.npy",
+    "annotations": [
+      {
+        "classname": "Chair",
+        "bbox": [
+          162,
+          330,
+          324,
+          479
+        ],
+        "confidence": 0.6194673180580139
+      },
+      {
+        "classname": "Chair",
+        "bbox": [
+          401,
+          317,
+          554,
+          480
+        ],
+        "confidence": 0.6141244769096375
+      },
+      {
+        "classname": "Monitor/TV",
+        "bbox": [
+          535,
+          241,
+          610,
+          309
+        ],
+        "confidence": 0.5558488368988037
+      },
+      {
+        "classname": "Lamp",
+        "bbox": [
+          392,
+          0,
+          440,
+          52
+        ],
+        "confidence": 0.5030741095542908
+      },
+      {
+        "classname": "Blackboard/Whiteboard",
+        "bbox": [
+          324,
+          179,
+          409,
+          255
+        ],
+        "confidence": 0.44050875306129456
+      },
+      {
+        "classname": "Chair",
+        "bbox": [
+          309,
+          258,
+          349,
+          273
+        ],
+        "confidence": 0.3708759844303131
+      },
+      {
+        "classname": "Chair",
+        "bbox": [
+          381,
+          257,
+          415,
+          272
+        ],
+        "confidence": 0.36596599221229553
+      },
+      {
+        "classname": "Desk",
+        "bbox": [
+          1,
+          295,
+          627,
+          479
+        ],
+        "confidence": 0.3320642411708832
+      },
+      {
+        "classname": "Chair",
+        "bbox": [
+          190,
+          256,
+          232,
+          272
+        ],
+        "confidence": 0.294003963470459
+      },
+      {
+        "classname": "Chair",
+        "bbox": [
+          83,
+          256,
+          133,
+          275
+        ],
+        "confidence": 0.2916276156902313
+      },
+      {
+        "classname": "Chair",
+        "bbox": [
+          454,
+          258,
+          485,
+          272
+        ],
+        "confidence": 0.2857300937175751
+      },
+      {
+        "classname": "Chair",
+        "bbox": [
+          73,
+          274,
+          154,
+          317
+        ],
+        "confidence": 0.28126025199890137
+      },
+      {
+        "classname": "Monitor/TV",
+        "bbox": [
+          390,
+          56,
+          476,
+          117
+        ],
+        "confidence": 0.27862662076950073
+      },
+      {
+        "classname": "Chair",
+        "bbox": [
+          266,
+          274,
+          332,
+          309
+        ],
+        "confidence": 0.26995518803596497
+      },
+      {
+        "classname": "Monitor/TV",
+        "bbox": [
+          82,
+          194,
+          117,
+          213
+        ],
+        "confidence": 0.2636863589286804
+      },
+      {
+        "classname": "Speaker",
+        "bbox": [
+          390,
+          56,
+          476,
+          118
+        ],
+        "confidence": 0.25282156467437744
+      },
+      {
+        "classname": "Chair",
+        "bbox": [
+          493,
+          265,
+          538,
+          307
+        ],
+        "confidence": 0.25213927030563354
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_174021840342_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_174021840342_depth.npy",
+    "annotations": [
+      {
+        "classname": "Car",
+        "bbox": [
+          0,
+          50,
+          636,
+          477
+        ],
+        "confidence": 0.5092337131500244
+      },
+      {
+        "classname": "Car",
+        "bbox": [
+          436,
+          63,
+          562,
+          109
+        ],
+        "confidence": 0.37435808777809143
+      },
+      {
+        "classname": "Car",
+        "bbox": [
+          554,
+          67,
+          627,
+          103
+        ],
+        "confidence": 0.3629642724990845
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_200434373094_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_200434373094_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          2,
+          1,
+          294,
+          421
+        ],
+        "confidence": 0.32930508255958557
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_170809612929_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_170809612929_depth.npy",
+    "annotations": [
+      {
+        "classname": "Apple",
+        "bbox": [
+          401,
+          137,
+          595,
+          316
+        ],
+        "confidence": 0.44184818863868713
+      },
+      {
+        "classname": "Apple",
+        "bbox": [
+          0,
+          0,
+          129,
+          121
+        ],
+        "confidence": 0.2649131715297699
+      },
+      {
+        "classname": "Apple",
+        "bbox": [
+          435,
+          316,
+          639,
+          479
+        ],
+        "confidence": 0.26438644528388977
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092836210608_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092836210608_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          31,
+          375,
+          342,
+          479
+        ],
+        "confidence": 0.43033668398857117
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195252565358_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195252565358_depth.npy",
+    "annotations": [
+      {
+        "classname": "Surfboard",
+        "bbox": [
+          232,
+          128,
+          358,
+          434
+        ],
+        "confidence": 0.2974529564380646
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092631650866_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092631650866_depth.npy",
+    "annotations": [
+      {
+        "classname": "Barrel/bucket",
+        "bbox": [
+          156,
+          318,
+          222,
+          417
+        ],
+        "confidence": 0.7743942737579346
+      },
+      {
+        "classname": "Barrel/bucket",
+        "bbox": [
+          205,
+          231,
+          250,
+          281
+        ],
+        "confidence": 0.5665632486343384
+      },
+      {
+        "classname": "Barrel/bucket",
+        "bbox": [
+          198,
+          247,
+          524,
+          480
+        ],
+        "confidence": 0.543052077293396
+      },
+      {
+        "classname": "Barrel/bucket",
+        "bbox": [
+          482,
+          228,
+          547,
+          280
+        ],
+        "confidence": 0.4544844627380371
+      },
+      {
+        "classname": "Barrel/bucket",
+        "bbox": [
+          618,
+          409,
+          639,
+          478
+        ],
+        "confidence": 0.3405240476131439
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_170911058250_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_170911058250_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          0,
+          0,
+          639,
+          478
+        ],
+        "confidence": 0.34197285771369934
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_194934378108_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_194934378108_depth.npy",
+    "annotations": [
+      {
+        "classname": "Skateboard",
+        "bbox": [
+          301,
+          118,
+          398,
+          437
+        ],
+        "confidence": 0.5257688164710999
+      },
+      {
+        "classname": "Surfboard",
+        "bbox": [
+          301,
+          117,
+          399,
+          435
+        ],
+        "confidence": 0.2859683930873871
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_161556026144_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_161556026144_depth.npy",
+    "annotations": [
+      {
+        "classname": "Bed",
+        "bbox": [
+          7,
+          52,
+          635,
+          476
+        ],
+        "confidence": 0.38161545991897583
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175027077293_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175027077293_depth.npy",
+    "annotations": [
+      {
+        "classname": "Traffic cone",
+        "bbox": [
+          74,
+          174,
+          199,
+          377
+        ],
+        "confidence": 0.9908868074417114
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093613097212_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_093613097212_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          0,
+          0,
+          403,
+          476
+        ],
+        "confidence": 0.8339501619338989
+      },
+      {
+        "classname": "Person",
+        "bbox": [
+          0,
+          0,
+          241,
+          479
+        ],
+        "confidence": 0.8202511668205261
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195633966461_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195633966461_depth.npy",
+    "annotations": [
+      {
+        "classname": "Boat",
+        "bbox": [
+          339,
+          240,
+          580,
+          298
+        ],
+        "confidence": 0.4112562835216522
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195229539787_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195229539787_depth.npy",
+    "annotations": [
+      {
+        "classname": "Other Shoes",
+        "bbox": [
+          425,
+          0,
+          522,
+          55
+        ],
+        "confidence": 0.3537551760673523
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175636794807_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175636794807_depth.npy",
+    "annotations": [
+      {
+        "classname": "Handbag/Satchel",
+        "bbox": [
+          192,
+          349,
+          335,
+          434
+        ],
+        "confidence": 0.2809993624687195
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175035391375_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175035391375_depth.npy",
+    "annotations": [
+      {
+        "classname": "Traffic cone",
+        "bbox": [
+          144,
+          216,
+          251,
+          395
+        ],
+        "confidence": 0.9884330630302429
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175042265716_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175042265716_depth.npy",
+    "annotations": [
+      {
+        "classname": "Traffic cone",
+        "bbox": [
+          123,
+          159,
+          233,
+          347
+        ],
+        "confidence": 0.9480839371681213
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092643616909_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_092643616909_depth.npy",
+    "annotations": [
+      {
+        "classname": "Barrel/bucket",
+        "bbox": [
+          0,
+          273,
+          34,
+          391
+        ],
+        "confidence": 0.8187457919120789
+      },
+      {
+        "classname": "Barrel/bucket",
+        "bbox": [
+          0,
+          185,
+          32,
+          260
+        ],
+        "confidence": 0.7340437769889832
+      },
+      {
+        "classname": "Barrel/bucket",
+        "bbox": [
+          165,
+          166,
+          531,
+          479
+        ],
+        "confidence": 0.5301055312156677
+      },
+      {
+        "classname": "Barrel/bucket",
+        "bbox": [
+          472,
+          368,
+          587,
+          427
+        ],
+        "confidence": 0.3352975845336914
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_170816741655_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_170816741655_depth.npy",
+    "annotations": [
+      {
+        "classname": "Lantern",
+        "bbox": [
+          193,
+          345,
+          338,
+          480
+        ],
+        "confidence": 0.4540855288505554
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175533632831_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175533632831_depth.npy",
+    "annotations": [
+      {
+        "classname": "Boat",
+        "bbox": [
+          51,
+          218,
+          152,
+          243
+        ],
+        "confidence": 0.37760812044143677
+      },
+      {
+        "classname": "Boat",
+        "bbox": [
+          93,
+          222,
+          151,
+          243
+        ],
+        "confidence": 0.27591386437416077
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_160817968915_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250805_160817968915_depth.npy",
+    "annotations": [
+      {
+        "classname": "Plate",
+        "bbox": [
+          323,
+          0,
+          639,
+          132
+        ],
+        "confidence": 0.6787296533584595
+      },
+      {
+        "classname": "Knife",
+        "bbox": [
+          58,
+          0,
+          472,
+          480
+        ],
+        "confidence": 0.6161180734634399
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175838583338_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175838583338_depth.npy",
+    "annotations": [
+      {
+        "classname": "Lamp",
+        "bbox": [
+          340,
+          130,
+          397,
+          180
+        ],
+        "confidence": 0.3172253370285034
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_185842875631_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_185842875631_depth.npy",
+    "annotations": [
+      {
+        "classname": "Laptop",
+        "bbox": [
+          167,
+          74,
+          623,
+          480
+        ],
+        "confidence": 0.8911332488059998
+      },
+      {
+        "classname": "Radiator",
+        "bbox": [
+          0,
+          69,
+          280,
+          253
+        ],
+        "confidence": 0.8807773590087891
+      },
+      {
+        "classname": "Desk",
+        "bbox": [
+          1,
+          160,
+          623,
+          479
+        ],
+        "confidence": 0.8576136231422424
+      },
+      {
+        "classname": "Keyboard",
+        "bbox": [
+          241,
+          210,
+          310,
+          260
+        ],
+        "confidence": 0.47131776809692383
+      },
+      {
+        "classname": "Pen/Pencil",
+        "bbox": [
+          14,
+          277,
+          155,
+          331
+        ],
+        "confidence": 0.46653762459754944
+      },
+      {
+        "classname": "Plate",
+        "bbox": [
+          179,
+          196,
+          243,
+          217
+        ],
+        "confidence": 0.3427453637123108
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195323805241_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195323805241_depth.npy",
+    "annotations": [
+      {
+        "classname": "Skateboard",
+        "bbox": [
+          319,
+          185,
+          430,
+          451
+        ],
+        "confidence": 0.43831419944763184
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195752405132_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_195752405132_depth.npy",
+    "annotations": [
+      {
+        "classname": "Sink",
+        "bbox": [
+          245,
+          189,
+          492,
+          246
+        ],
+        "confidence": 0.27515265345573425
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_200425652152_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_200425652152_depth.npy",
+    "annotations": [
+      {
+        "classname": "Person",
+        "bbox": [
+          0,
+          1,
+          517,
+          427
+        ],
+        "confidence": 0.3166274130344391
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175023568980_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175023568980_depth.npy",
+    "annotations": [
+      {
+        "classname": "High Heels",
+        "bbox": [
+          27,
+          303,
+          162,
+          480
+        ],
+        "confidence": 0.6880138516426086
+      }
+    ]
+  },
+  {
+    "image_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175942808248_rgb.png",
+    "depth_path": "C:\\Users\\SeemanthK\\Downloads\\data_new\\data_new\\20250804_175942808248_depth.npy",
+    "annotations": [
+      {
+        "classname": "Truck",
+        "bbox": [
+          123,
+          67,
+          639,
+          356
+        ],
+        "confidence": 0.3410177528858185
+      }
+    ]
+  }
+]
